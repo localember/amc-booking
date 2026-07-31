@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Booking Instructions: Advanced Medical Centers</title>
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}</style>
+</head>
+<body>
+<style>
+  :root{
+    --ground:#FBFCFC;
+    --surface:#FFFFFF;
+    --surface-sunk:#EFF4F3;
+    --line:#DCE5E4;
+    --ink:#12201F;
+    --ink-soft:#4C5F5D;
+    --ink-faint:#71827F;
+    --deerwood:#0E6E62;
+    --deerwood-wash:#E4F0EE;
+    --st103:#3A5578;
+    --st103-wash:#E6EBF2;
+    --caution:#8A4B1F;
+    --caution-wash:#F7EDE4;
+    --focus:#0E6E62;
+    --radius:10px;
+    --shadow:0 1px 2px rgba(18,32,31,.06), 0 8px 24px -16px rgba(18,32,31,.28);
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ground:#0D1514; --surface:#141F1E; --surface-sunk:#101A19; --line:#253532;
+      --ink:#EAF2F0; --ink-soft:#A9BCB8; --ink-faint:#839793;
+      --deerwood:#4FBFAC; --deerwood-wash:#122B27;
+      --st103:#8AA9D0; --st103-wash:#16212F;
+      --caution:#D79A64; --caution-wash:#2A1F16;
+      --focus:#4FBFAC;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"]{
+    --ground:#0D1514; --surface:#141F1E; --surface-sunk:#101A19; --line:#253532;
+    --ink:#EAF2F0; --ink-soft:#A9BCB8; --ink-faint:#839793;
+    --deerwood:#4FBFAC; --deerwood-wash:#122B27;
+    --st103:#8AA9D0; --st103-wash:#16212F;
+    --caution:#D79A64; --caution-wash:#2A1F16;
+    --focus:#4FBFAC;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.7);
+  }
+  :root[data-theme="light"]{
+    --ground:#FBFCFC; --surface:#FFFFFF; --surface-sunk:#EFF4F3; --line:#DCE5E4;
+    --ink:#12201F; --ink-soft:#4C5F5D; --ink-faint:#71827F;
+    --deerwood:#0E6E62; --deerwood-wash:#E4F0EE;
+    --st103:#3A5578; --st103-wash:#E6EBF2;
+    --caution:#8A4B1F; --caution-wash:#F7EDE4;
+    --focus:#0E6E62;
+    --shadow:0 1px 2px rgba(18,32,31,.06), 0 8px 24px -16px rgba(18,32,31,.28);
+  }
+
+  body{
+    background:var(--ground); color:var(--ink);
+    font-family:var(--sans); font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:52rem; margin:0 auto; padding:3rem 1.25rem 5rem;
+        display:flex; flex-direction:column; gap:3rem;}
+
+  .masthead{display:flex; flex-direction:column; gap:.6rem;}
+  .eyebrow{font-size:.75rem; letter-spacing:.13em; text-transform:uppercase;
+           font-weight:650; color:var(--deerwood);}
+  h1{font-size:clamp(1.9rem,1.3rem + 2.4vw,2.7rem); line-height:1.12;
+     letter-spacing:-.022em; font-weight:700; text-wrap:balance; margin:0;}
+  .standfirst{color:var(--ink-soft); max-width:44ch; font-size:1.05rem; margin:0;}
+
+  .note{display:flex; gap:.85rem; padding:1rem 1.15rem; border-radius:var(--radius);
+        background:var(--surface-sunk); border:1px solid var(--line);
+        color:var(--ink-soft); font-size:.95rem;}
+  .note strong{color:var(--ink); font-weight:650;}
+  .note--caution{background:var(--caution-wash); border-color:color-mix(in srgb,var(--caution) 32%,transparent);}
+  .note--caution .marker{color:var(--caution);}
+  .marker{flex:none; font-weight:700; color:var(--ink-faint);}
+
+  .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:.85rem;
+         list-style:none; padding:0; margin:0; counter-reset:s;}
+  .steps li{counter-increment:s; background:var(--surface); border:1px solid var(--line);
+            border-radius:var(--radius); padding:1.1rem 1.15rem;
+            display:flex; flex-direction:column; gap:.3rem;}
+  .steps li::before{content:counter(s); font-family:var(--mono); font-size:.72rem;
+                    font-weight:700; color:var(--deerwood); letter-spacing:.06em;}
+  .steps b{font-weight:650; font-size:1rem;}
+  .steps span{color:var(--ink-soft); font-size:.9rem;}
+
+  section{display:flex; flex-direction:column; gap:1.1rem;}
+  h2{font-size:1.35rem; letter-spacing:-.015em; font-weight:680; margin:0; text-wrap:balance;}
+  .office-head{display:flex; align-items:baseline; gap:.7rem; flex-wrap:wrap;}
+  .tag{font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; font-weight:700;
+       padding:.25rem .55rem; border-radius:999px;}
+  .tag--d{background:var(--deerwood-wash); color:var(--deerwood);}
+  .tag--s{background:var(--st103-wash); color:var(--st103);}
+
+  .cards{display:flex; flex-direction:column; gap:.85rem;}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+        border-left:4px solid var(--rail,var(--deerwood)); box-shadow:var(--shadow);
+        padding:1.15rem 1.25rem; display:flex; flex-direction:column; gap:.9rem;}
+  .card-top{display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; flex-wrap:wrap;}
+  .svc{font-size:1.1rem; font-weight:650; letter-spacing:-.01em;}
+  .svc small{display:block; font-weight:450; font-size:.88rem; color:var(--ink-faint); margin-top:.15rem;}
+  .dur{flex:none; font-family:var(--mono); font-variant-numeric:tabular-nums;
+       font-size:.8rem; font-weight:600; color:var(--ink-soft);
+       background:var(--surface-sunk); border:1px solid var(--line);
+       padding:.3rem .6rem; border-radius:999px; white-space:nowrap;}
+  .actions{display:flex; gap:.6rem; flex-wrap:wrap;}
+  .btn{font:inherit; font-size:.95rem; font-weight:600; cursor:pointer;
+       border-radius:8px; padding:.65rem 1.1rem; border:1px solid transparent;
+       display:inline-flex; align-items:center; gap:.45rem; text-decoration:none;
+       transition:transform .12s ease, filter .12s ease;}
+  .btn--go{background:var(--rail,var(--deerwood)); color:var(--ground); flex:1 1 14rem; justify-content:center;}
+  .btn--copy{background:transparent; color:var(--ink-soft); border-color:var(--line);}
+  .btn:hover{filter:brightness(1.06); transform:translateY(-1px);}
+  .btn:focus-visible{outline:2px solid var(--focus); outline-offset:2px;}
+  @media (prefers-reduced-motion:reduce){ .btn{transition:none;} .btn:hover{transform:none;} }
+
+  .rules{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.7rem;}
+  .rules li{display:flex; gap:.75rem; align-items:flex-start;}
+  .rules li::before{content:""; flex:none; width:.5rem; height:.5rem; margin-top:.55rem;
+                    border-radius:2px; background:var(--deerwood);}
+  .rules b{font-weight:650;}
+  .pending{font-size:.82rem; font-weight:650; color:var(--caution);
+           background:var(--caution-wash); padding:.1rem .45rem; border-radius:4px;
+           border:1px solid color-mix(in srgb,var(--caution) 30%,transparent); white-space:nowrap;}
+
+  .quote{font-family:var(--mono); font-size:.92rem; background:var(--surface-sunk);
+         border:1px dashed var(--line); border-radius:8px; padding:.6rem .8rem;
+         color:var(--ink); display:inline-block;}
+
+  .staff{background:var(--surface-sunk); border:1px solid var(--line);
+         border-radius:var(--radius); padding:1.25rem;}
+  .staff .cards{margin-top:.9rem;}
+  .staff .card{box-shadow:none;}
+
+  footer{border-top:1px solid var(--line); padding-top:1.5rem;
+         color:var(--ink-faint); font-size:.85rem; display:flex; flex-direction:column; gap:.4rem;}
+  a{color:var(--deerwood);}
+  .toast{position:fixed; left:50%; bottom:1.5rem; transform:translateX(-50%);
+         background:var(--ink); color:var(--ground); padding:.6rem 1.1rem; border-radius:999px;
+         font-size:.9rem; font-weight:600; opacity:0; pointer-events:none; transition:opacity .18s ease;}
+  .toast.show{opacity:1;}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="eyebrow">Advanced Medical Centers</div>
+    <h1>Booking a new patient</h1>
+    <p class="standfirst">For the office team and the call center. Neuropathy, men's health and the Magic Chair.</p>
+  </header>
+
+  <div class="note">
+    <span class="marker">&#9679;</span>
+    <div><strong>Current patients are not affected.</strong> Their appointments stay in ChiroTouch and
+    the front desk handles them exactly as today. This page is only for new patients coming from
+    calls and enquiries.</div>
+  </div>
+
+  <ol class="steps">
+    <li><b>Which office?</b><span>Deerwood or 103rd St. Ask which is easier for them.</span></li>
+    <li><b>Which service?</b><span>Neuropathy, men's health, or Magic Chair.</span></li>
+    <li><b>Open that link</b><span>Pick a time, enter their details. That's the booking.</span></li>
+  </ol>
+
+  <section>
+    <div class="office-head"><h2>Deerwood</h2><span class="tag tag--d">All three services</span></div>
+    <div class="cards" style="--rail:var(--deerwood)">
+
+      <article class="card">
+        <div class="card-top">
+          <div class="svc">Neuropathy consultation</div>
+          <div class="dur">1 hour</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/xpyK7uyjYuDd8OSVsoKq" target="_blank" rel="noopener">Open booking page</a>
+          <button class="btn btn--copy" data-copy="https://api.leadconnectorhq.com/widget/booking/xpyK7uyjYuDd8OSVsoKq">Copy link</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="svc">Men's health (ED) consultation
+            <small>A short questionnaire is sent before the visit.</small></div>
+          <div class="dur">30 min</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/g2D6Vjy9kygeCPfyZ30x" target="_blank" rel="noopener">Open booking page</a>
+          <button class="btn btn--copy" data-copy="https://api.leadconnectorhq.com/widget/booking/g2D6Vjy9kygeCPfyZ30x">Copy link</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="svc">Magic Chair consultation
+            <small>Also the right booking for incontinence and pelvic floor enquiries.</small></div>
+          <div class="dur">30 min</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/8qbx61XnCB2qmKh49WQf" target="_blank" rel="noopener">Open booking page</a>
+          <button class="btn btn--copy" data-copy="https://api.leadconnectorhq.com/widget/booking/8qbx61XnCB2qmKh49WQf">Copy link</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="office-head"><h2>103rd St</h2><span class="tag tag--s">No Magic Chair</span></div>
+    <div class="cards" style="--rail:var(--st103)">
+
+      <article class="card">
+        <div class="card-top">
+          <div class="svc">Neuropathy consultation</div>
+          <div class="dur">1 hour</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/qy6bdbfyBn0ThivGJB1J" target="_blank" rel="noopener">Open booking page</a>
+          <button class="btn btn--copy" data-copy="https://api.leadconnectorhq.com/widget/booking/qy6bdbfyBn0ThivGJB1J">Copy link</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="svc">Men's health (ED) consultation
+            <small>A short questionnaire is sent before the visit.</small></div>
+          <div class="dur">30 min</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/VANHyL5qvIfDn52vvP9L" target="_blank" rel="noopener">Open booking page</a>
+          <button class="btn btn--copy" data-copy="https://api.leadconnectorhq.com/widget/booking/VANHyL5qvIfDn52vvP9L">Copy link</button>
+        </div>
+      </article>
+
+    </div>
+    <div class="note note--caution">
+      <span class="marker">&#9888;</span>
+      <div><strong>The Magic Chair is only at Deerwood.</strong> There is no 103rd St link for it on
+      purpose. If a caller wants the Magic Chair, they are booking at Deerwood.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What the system handles for you</h2>
+    <ul class="rules">
+      <li><b>Two appointments can run at once at each office.</b> Once two are booked for the same
+        time, that time stops being offered for every service at that office.</li>
+      <li><b>The offices are independent.</b> Deerwood filling up has no effect on 103rd St.</li>
+      <li><b>Appointment lengths are already set:</b> an hour for neuropathy, half an hour for
+        the others. You never choose the length.</li>
+      <li><b>Bookings open Monday to Friday, 9:00am&ndash;5:00pm.</b>
+        <span class="pending">To be confirmed by Dr. Carter</span></li>
+      <li><b>At least 4 hours' notice</b>, and up to <b>30 days</b> ahead.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>If a time won't book</h2>
+    <p style="margin:0; color:var(--ink-soft);">You may see:</p>
+    <div class="quote">The slot you have selected is no longer available.</div>
+    <p style="margin:0;">That means the office is already at capacity for that time. Either
+    someone booked it while you were on the call, or both appointment slots are taken.
+    <b>Offer the next available time.</b> Nothing is broken and nothing needs reporting.</p>
+  </section>
+
+  <section>
+    <h2>Changing or cancelling</h2>
+    <p style="margin:0;">The patient can reschedule or cancel themselves using the confirmation email
+    they receive. For staff to change a booking on someone's behalf, or to see the day's
+    appointments, use the Calendars area in GoHighLevel.</p>
+  </section>
+
+  <section class="staff">
+    <h2>Office staff only</h2>
+    <p style="margin:.4rem 0 0; color:var(--ink-soft); font-size:.95rem;">Treatment visits are booked
+    by the office, not the call center. These are not part of the new-patient flow.</p>
+    <div class="cards">
+      <article class="card" style="--rail:var(--deerwood)">
+        <div class="card-top"><div class="svc">Deerwood Treatment</div><div class="dur">30 min</div></div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/kKB6btMPgRRbk98U420S" target="_blank" rel="noopener">Open booking page</a>
+        </div>
+      </article>
+      <article class="card" style="--rail:var(--st103)">
+        <div class="card-top"><div class="svc">103rd St Treatment</div><div class="dur">30 min</div></div>
+        <div class="actions">
+          <a class="btn btn--go" href="https://api.leadconnectorhq.com/widget/booking/HarELQ8nfIcOB31w7357" target="_blank" rel="noopener">Open booking page</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <div>Prepared by Local Ember for Advanced Medical Centers.</div>
+    <div>The 9&ndash;5 Monday&ndash;Friday booking hours shown above are provisional and need Dr. Carter's
+      confirmation before this page is used for advertising.</div>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast">Link copied</div>
+
+<script>
+  const toast = document.getElementById('toast');
+  let t;
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      const url = b.getAttribute('data-copy');
+      const done = function () {
+        toast.classList.add('show');
+        clearTimeout(t);
+        t = setTimeout(function () { toast.classList.remove('show'); }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+</script>
+</body>
+</html>
